@@ -1,0 +1,18 @@
+{
+  "name": "persary",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Persary, planner e diário pessoal",
+  "scripts": {
+    "icons": "capacitor-assets generate --android --iconBackgroundColor '#0a1f9e' --splashBackgroundColor '#0a1f9e'",
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0"
+  }
+}
